@@ -30,7 +30,7 @@ Dust storms cut solar output in Saudi Arabia, and standard forecasts miss them. 
 Open the notebook in Colab and run all cells. No API keys needed; data downloads live.
 
 ## Credits
-Built by Muhammad Abdullah Adnan and Syed Muhammad Faiq Gilani
+Built by Muhammad Abdullah Adnan and Syed Muhammad Faiq Gilani.
 - Solar and weather data: NASA Langley Research Center POWER Project, funded through the NASA Earth Science Division. Accessed Nov 2026.
 - Dust data: CAMS (Copernicus Atmosphere Monitoring Service), served by [Open-Meteo.com](https://open-meteo.com/) under CC BY 4.0. Contains modified Copernicus Atmosphere Monitoring Service information.
 - Open-Meteo's free API is for non-commercial use.
