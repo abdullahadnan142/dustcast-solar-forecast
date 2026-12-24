@@ -4,7 +4,7 @@ Dust storms cut solar output in Saudi Arabia, and standard forecasts miss them. 
 
 **Veritas AI International High School Hackathon 2026, AI + Climate track.** Awarded an Excellence Award. Submitted 15 Nov 2026.
 
-[Demo video](YOUR_YOUTUBE_LINK) · [Open in Colab](https://colab.research.google.com/github/USERNAME/dustcast-solar-forecast/blob/main/YOUR_NOTEBOOK.ipynb)
+[Demo video](https://youtu.be/29Uc7WgJSV4?si=TgQwWTioD6I_h9D6) · [Open in Colab](https://colab.research.google.com/drive/1g_OFZ1E-DX3Jo9iKuUEE9BGCF1g9S21m?usp=sharing)
 
 ## How it works
 - Daily solar and weather data from NASA POWER, plus dust (aerosol) data from CAMS via Open-Meteo, for Sakaka (29.97°N, 40.20°E).
@@ -30,7 +30,7 @@ Dust storms cut solar output in Saudi Arabia, and standard forecasts miss them. 
 Open the notebook in Colab and run all cells. No API keys needed; data downloads live.
 
 ## Credits
-Built by Muhammad Abdullah Adnan and Syed Muhammad Faiq Gilani.
+Built by Muhammad Abdullah Adnan and Syed Muhammad Faiq Gilani
 - Solar and weather data: NASA Langley Research Center POWER Project, funded through the NASA Earth Science Division. Accessed Nov 2026.
 - Dust data: CAMS (Copernicus Atmosphere Monitoring Service), served by [Open-Meteo.com](https://open-meteo.com/) under CC BY 4.0. Contains modified Copernicus Atmosphere Monitoring Service information.
 - Open-Meteo's free API is for non-commercial use.
